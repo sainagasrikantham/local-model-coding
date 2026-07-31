@@ -199,7 +199,7 @@ This is my `settings.json` under `~.claude/settings.json`.
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "env": {
     "ANTHROPIC_BASE_URL": "https://openrouter.ai/api",
-    "ANTHROPIC_AUTH_TOKEN": "YOUR_API_KEY_HERE",
+    "ANTHROPIC_AUTH_TOKEN": "YOUR_ANTHROPIC_API_KEY_HERE",
     "ANTHROPIC_MODEL": "openrouter/free",
     "ANTHROPIC_DEFAULT_SONNET_MODEL": "openrouter/free",
     "ANTHROPIC_DEFAULT_OPUS_MODEL": "openrouter/free",
