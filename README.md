@@ -230,3 +230,46 @@ This is my `settings.json` under `~.claude/settings.json`.
   "theme": "dark"
 }
 ```
+
+## OpenCode
+
+As of **Dec 02, 2026**, the following setup with OpenCode works best with my *Macbook Air M5 16GB*.
+
+Following are the contents of my OpenCode config located at `~/.config/opencode/opencode.json`.
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "ollama": {
+      "name": "Ollama",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "http://127.0.0.1:11434/v1"
+      },
+      "models": {
+        "mimo-v2.6": {
+          "name": "Mimo 2.6"
+        },
+        "qwen3.5:latest": {
+          "name": "Qwen 3.5"
+        },
+        "gemma4:e4b": {
+          "name": "Gemma 4 E4B",
+          "limit": {
+            "context": 128000,
+            "output": 1024
+          }
+        }
+      }
+    }
+  },
+  "model": "ollama/gemma4:e4b"
+}
+```
+
+Download the models with the following commands:
+```sh
+ollama pull mimo-v2.6
+ollama pull gemma4:e4b
+```
